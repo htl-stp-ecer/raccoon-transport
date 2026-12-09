@@ -162,51 +162,51 @@ namespace raccoon::channels
         {"camera/response", "string_t", 64, 1048576, false, true, false},
         {"camera/state/status", "string_t", 32, 1048576, false, false, true},
         {"camera/state/error", "string_t", 32, 1048576, false, false, true},
-        {"hardware/calib_board/icm/state/accel", "vector3f_t", 64, 20, true, false, true},
-        {"hardware/calib_board/icm/state/gyro", "vector3f_t", 64, 20, true, false, true},
-        {"hardware/calib_board/icm/state/gyro_corrected", "vector3f_t", 64, 20, true, false, true},
-        {"hardware/calib_board/icm/state/gyro_bias", "vector3f_t", 64, 20, true, false, true},
-        {"hardware/calib_board/icm/state/temperature", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/icm/state/quat_w", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/icm/state/quat_x", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/icm/state/quat_y", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/icm/state/quat_z", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/icm/state/euler_roll", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/icm/state/euler_pitch", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/icm/state/euler_yaw", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/icm/state/at_rest", "scalar_i32_t", 64, 12, true, false, true},
-        {"hardware/calib_board/icm/state/bias_persisted", "scalar_i32_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/delta_x", "scalar_i32_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/delta_y", "scalar_i32_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/squal", "scalar_i32_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/shutter", "scalar_i32_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/motion", "scalar_i32_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/acc_x", "scalar_i32_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/acc_y", "scalar_i32_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/cal_cx_per_cm", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/cal_cy_per_cm", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/cal_height_mm", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/cal_off_x_mm", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/cal_off_y_mm", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/cal_valid", "scalar_i32_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/cm_dx", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/cm_dy", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/cm_pos_x", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/paa/state/cm_pos_y", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/odom/state/pos_x", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/odom/state/pos_y", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/odom/state/heading", "scalar_f_t", 64, 12, true, false, true},
-        {"hardware/calib_board/state/board", "string_t", 32, 1048576, false, false, true},
-        {"hardware/calib_board/state/port", "string_t", 32, 1048576, false, false, true},
-        {"hardware/calib_board/state/icm", "string_t", 32, 1048576, false, false, true},
-        {"hardware/calib_board/state/paa", "string_t", 32, 1048576, false, false, true},
-        {"hardware/calib_board/state/stats", "string_t", 32, 1048576, false, false, true},
-        {"hardware/calib_board/paa/cmd/set_calibration", "string_t", 64, 1048576, false, false, false},
-        {"hardware/calib_board/paa/cmd/set_offset", "string_t", 64, 1048576, false, false, false},
-        {"hardware/calib_board/paa/cmd/reset_position", "scalar_i32_t", 64, 12, true, false, false},
-        {"hardware/calib_board/icm/cmd/save_gyro_bias", "scalar_i32_t", 64, 12, true, false, false},
-        {"hardware/calib_board/icm/cmd/reset_gyro_bias", "scalar_i32_t", 64, 12, true, false, false},
-        {"hardware/calib_board/odom/cmd/reset", "scalar_i32_t", 64, 12, true, true, false},
+        {"calib_board/icm/state/accel", "vector3f_t", 64, 20, true, false, true},
+        {"calib_board/icm/state/gyro", "vector3f_t", 64, 20, true, false, true},
+        {"calib_board/icm/state/gyro_corrected", "vector3f_t", 64, 20, true, false, true},
+        {"calib_board/icm/state/gyro_bias", "vector3f_t", 64, 20, true, false, true},
+        {"calib_board/icm/state/temperature", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/icm/state/quat_w", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/icm/state/quat_x", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/icm/state/quat_y", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/icm/state/quat_z", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/icm/state/euler_roll", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/icm/state/euler_pitch", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/icm/state/euler_yaw", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/icm/state/at_rest", "scalar_i32_t", 64, 12, true, false, true},
+        {"calib_board/icm/state/bias_persisted", "scalar_i32_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/delta_x", "scalar_i32_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/delta_y", "scalar_i32_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/squal", "scalar_i32_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/shutter", "scalar_i32_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/motion", "scalar_i32_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/acc_x", "scalar_i32_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/acc_y", "scalar_i32_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/cal_cx_per_cm", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/cal_cy_per_cm", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/cal_height_mm", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/cal_off_x_mm", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/cal_off_y_mm", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/cal_valid", "scalar_i32_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/cm_dx", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/cm_dy", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/cm_pos_x", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/paa/state/cm_pos_y", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/odom/state/pos_x", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/odom/state/pos_y", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/odom/state/heading", "scalar_f_t", 64, 12, true, false, true},
+        {"calib_board/state/board", "string_t", 32, 1048576, false, false, true},
+        {"calib_board/state/port", "string_t", 32, 1048576, false, false, true},
+        {"calib_board/state/icm", "string_t", 32, 1048576, false, false, true},
+        {"calib_board/state/paa", "string_t", 32, 1048576, false, false, true},
+        {"calib_board/state/stats", "string_t", 32, 1048576, false, false, true},
+        {"calib_board/paa/cmd/set_calibration", "string_t", 64, 1048576, false, false, false},
+        {"calib_board/paa/cmd/set_offset", "string_t", 64, 1048576, false, false, false},
+        {"calib_board/paa/cmd/reset_position", "scalar_i32_t", 64, 12, true, false, false},
+        {"calib_board/icm/cmd/save_gyro_bias", "scalar_i32_t", 64, 12, true, false, false},
+        {"calib_board/icm/cmd/reset_gyro_bias", "scalar_i32_t", 64, 12, true, false, false},
+        {"calib_board/odom/cmd/reset", "scalar_i32_t", 64, 12, true, true, false},
     };
 
     // The table entry of a channel, or nullptr when the channel is not in the table.
@@ -384,84 +384,6 @@ namespace raccoon::channels
                 inline constexpr std::string_view BEMF_ACTIVE = "hardware/feature/state/bemf_active";
             }
         }
-        namespace calib_board
-        {
-            namespace icm
-            {
-                namespace state
-                {
-                    inline constexpr std::string_view ACCEL = "hardware/calib_board/icm/state/accel";
-                    inline constexpr std::string_view GYRO = "hardware/calib_board/icm/state/gyro";
-                    inline constexpr std::string_view GYRO_CORRECTED = "hardware/calib_board/icm/state/gyro_corrected";
-                    inline constexpr std::string_view GYRO_BIAS = "hardware/calib_board/icm/state/gyro_bias";
-                    inline constexpr std::string_view TEMPERATURE = "hardware/calib_board/icm/state/temperature";
-                    inline constexpr std::string_view QUAT_W = "hardware/calib_board/icm/state/quat_w";
-                    inline constexpr std::string_view QUAT_X = "hardware/calib_board/icm/state/quat_x";
-                    inline constexpr std::string_view QUAT_Y = "hardware/calib_board/icm/state/quat_y";
-                    inline constexpr std::string_view QUAT_Z = "hardware/calib_board/icm/state/quat_z";
-                    inline constexpr std::string_view EULER_ROLL = "hardware/calib_board/icm/state/euler_roll";
-                    inline constexpr std::string_view EULER_PITCH = "hardware/calib_board/icm/state/euler_pitch";
-                    inline constexpr std::string_view EULER_YAW = "hardware/calib_board/icm/state/euler_yaw";
-                    inline constexpr std::string_view AT_REST = "hardware/calib_board/icm/state/at_rest";
-                    inline constexpr std::string_view BIAS_PERSISTED = "hardware/calib_board/icm/state/bias_persisted";
-                }
-                namespace cmd
-                {
-                    inline constexpr std::string_view SAVE_GYRO_BIAS = "hardware/calib_board/icm/cmd/save_gyro_bias";
-                    inline constexpr std::string_view RESET_GYRO_BIAS = "hardware/calib_board/icm/cmd/reset_gyro_bias";
-                }
-            }
-            namespace paa
-            {
-                namespace state
-                {
-                    inline constexpr std::string_view DELTA_X = "hardware/calib_board/paa/state/delta_x";
-                    inline constexpr std::string_view DELTA_Y = "hardware/calib_board/paa/state/delta_y";
-                    inline constexpr std::string_view SQUAL = "hardware/calib_board/paa/state/squal";
-                    inline constexpr std::string_view SHUTTER = "hardware/calib_board/paa/state/shutter";
-                    inline constexpr std::string_view MOTION = "hardware/calib_board/paa/state/motion";
-                    inline constexpr std::string_view ACC_X = "hardware/calib_board/paa/state/acc_x";
-                    inline constexpr std::string_view ACC_Y = "hardware/calib_board/paa/state/acc_y";
-                    inline constexpr std::string_view CAL_CX_PER_CM = "hardware/calib_board/paa/state/cal_cx_per_cm";
-                    inline constexpr std::string_view CAL_CY_PER_CM = "hardware/calib_board/paa/state/cal_cy_per_cm";
-                    inline constexpr std::string_view CAL_HEIGHT_MM = "hardware/calib_board/paa/state/cal_height_mm";
-                    inline constexpr std::string_view CAL_OFF_X_MM = "hardware/calib_board/paa/state/cal_off_x_mm";
-                    inline constexpr std::string_view CAL_OFF_Y_MM = "hardware/calib_board/paa/state/cal_off_y_mm";
-                    inline constexpr std::string_view CAL_VALID = "hardware/calib_board/paa/state/cal_valid";
-                    inline constexpr std::string_view CM_DX = "hardware/calib_board/paa/state/cm_dx";
-                    inline constexpr std::string_view CM_DY = "hardware/calib_board/paa/state/cm_dy";
-                    inline constexpr std::string_view CM_POS_X = "hardware/calib_board/paa/state/cm_pos_x";
-                    inline constexpr std::string_view CM_POS_Y = "hardware/calib_board/paa/state/cm_pos_y";
-                }
-                namespace cmd
-                {
-                    inline constexpr std::string_view SET_CALIBRATION = "hardware/calib_board/paa/cmd/set_calibration";
-                    inline constexpr std::string_view SET_OFFSET = "hardware/calib_board/paa/cmd/set_offset";
-                    inline constexpr std::string_view RESET_POSITION = "hardware/calib_board/paa/cmd/reset_position";
-                }
-            }
-            namespace odom
-            {
-                namespace state
-                {
-                    inline constexpr std::string_view POS_X = "hardware/calib_board/odom/state/pos_x";
-                    inline constexpr std::string_view POS_Y = "hardware/calib_board/odom/state/pos_y";
-                    inline constexpr std::string_view HEADING = "hardware/calib_board/odom/state/heading";
-                }
-                namespace cmd
-                {
-                    inline constexpr std::string_view RESET = "hardware/calib_board/odom/cmd/reset";
-                }
-            }
-            namespace state
-            {
-                inline constexpr std::string_view BOARD = "hardware/calib_board/state/board";
-                inline constexpr std::string_view PORT = "hardware/calib_board/state/port";
-                inline constexpr std::string_view ICM = "hardware/calib_board/state/icm";
-                inline constexpr std::string_view PAA = "hardware/calib_board/state/paa";
-                inline constexpr std::string_view STATS = "hardware/calib_board/state/stats";
-            }
-        }
     }
     namespace system
     {
@@ -501,5 +423,83 @@ namespace raccoon::channels
             inline constexpr std::string_view REQUEST = "camera/cmd/request";
         }
         inline constexpr std::string_view RESPONSE = "camera/response";
+    }
+    namespace calib_board
+    {
+        namespace icm
+        {
+            namespace state
+            {
+                inline constexpr std::string_view ACCEL = "calib_board/icm/state/accel";
+                inline constexpr std::string_view GYRO = "calib_board/icm/state/gyro";
+                inline constexpr std::string_view GYRO_CORRECTED = "calib_board/icm/state/gyro_corrected";
+                inline constexpr std::string_view GYRO_BIAS = "calib_board/icm/state/gyro_bias";
+                inline constexpr std::string_view TEMPERATURE = "calib_board/icm/state/temperature";
+                inline constexpr std::string_view QUAT_W = "calib_board/icm/state/quat_w";
+                inline constexpr std::string_view QUAT_X = "calib_board/icm/state/quat_x";
+                inline constexpr std::string_view QUAT_Y = "calib_board/icm/state/quat_y";
+                inline constexpr std::string_view QUAT_Z = "calib_board/icm/state/quat_z";
+                inline constexpr std::string_view EULER_ROLL = "calib_board/icm/state/euler_roll";
+                inline constexpr std::string_view EULER_PITCH = "calib_board/icm/state/euler_pitch";
+                inline constexpr std::string_view EULER_YAW = "calib_board/icm/state/euler_yaw";
+                inline constexpr std::string_view AT_REST = "calib_board/icm/state/at_rest";
+                inline constexpr std::string_view BIAS_PERSISTED = "calib_board/icm/state/bias_persisted";
+            }
+            namespace cmd
+            {
+                inline constexpr std::string_view SAVE_GYRO_BIAS = "calib_board/icm/cmd/save_gyro_bias";
+                inline constexpr std::string_view RESET_GYRO_BIAS = "calib_board/icm/cmd/reset_gyro_bias";
+            }
+        }
+        namespace paa
+        {
+            namespace state
+            {
+                inline constexpr std::string_view DELTA_X = "calib_board/paa/state/delta_x";
+                inline constexpr std::string_view DELTA_Y = "calib_board/paa/state/delta_y";
+                inline constexpr std::string_view SQUAL = "calib_board/paa/state/squal";
+                inline constexpr std::string_view SHUTTER = "calib_board/paa/state/shutter";
+                inline constexpr std::string_view MOTION = "calib_board/paa/state/motion";
+                inline constexpr std::string_view ACC_X = "calib_board/paa/state/acc_x";
+                inline constexpr std::string_view ACC_Y = "calib_board/paa/state/acc_y";
+                inline constexpr std::string_view CAL_CX_PER_CM = "calib_board/paa/state/cal_cx_per_cm";
+                inline constexpr std::string_view CAL_CY_PER_CM = "calib_board/paa/state/cal_cy_per_cm";
+                inline constexpr std::string_view CAL_HEIGHT_MM = "calib_board/paa/state/cal_height_mm";
+                inline constexpr std::string_view CAL_OFF_X_MM = "calib_board/paa/state/cal_off_x_mm";
+                inline constexpr std::string_view CAL_OFF_Y_MM = "calib_board/paa/state/cal_off_y_mm";
+                inline constexpr std::string_view CAL_VALID = "calib_board/paa/state/cal_valid";
+                inline constexpr std::string_view CM_DX = "calib_board/paa/state/cm_dx";
+                inline constexpr std::string_view CM_DY = "calib_board/paa/state/cm_dy";
+                inline constexpr std::string_view CM_POS_X = "calib_board/paa/state/cm_pos_x";
+                inline constexpr std::string_view CM_POS_Y = "calib_board/paa/state/cm_pos_y";
+            }
+            namespace cmd
+            {
+                inline constexpr std::string_view SET_CALIBRATION = "calib_board/paa/cmd/set_calibration";
+                inline constexpr std::string_view SET_OFFSET = "calib_board/paa/cmd/set_offset";
+                inline constexpr std::string_view RESET_POSITION = "calib_board/paa/cmd/reset_position";
+            }
+        }
+        namespace odom
+        {
+            namespace state
+            {
+                inline constexpr std::string_view POS_X = "calib_board/odom/state/pos_x";
+                inline constexpr std::string_view POS_Y = "calib_board/odom/state/pos_y";
+                inline constexpr std::string_view HEADING = "calib_board/odom/state/heading";
+            }
+            namespace cmd
+            {
+                inline constexpr std::string_view RESET = "calib_board/odom/cmd/reset";
+            }
+        }
+        namespace state
+        {
+            inline constexpr std::string_view BOARD = "calib_board/state/board";
+            inline constexpr std::string_view PORT = "calib_board/state/port";
+            inline constexpr std::string_view ICM = "calib_board/state/icm";
+            inline constexpr std::string_view PAA = "calib_board/state/paa";
+            inline constexpr std::string_view STATS = "calib_board/state/stats";
+        }
     }
 }

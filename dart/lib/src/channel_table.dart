@@ -21,6 +21,7 @@ class _Channels {
   final protocol = const _Protocol();
   final ui = const _Ui();
   final camera = const _Camera();
+  final calibBoard = const _CalibBoard();
 }
 
 class _Hardware {
@@ -37,7 +38,6 @@ class _Hardware {
   final latch = const _HardwareLatch();
   final watchdog = const _HardwareWatchdog();
   final feature = const _HardwareFeature();
-  final calibBoard = const _HardwareCalibBoard();
 }
 
 class _HardwareImu {
@@ -222,105 +222,6 @@ class _HardwareFeatureState {
   String get bemfActive => 'hardware/feature/state/bemf_active';
 }
 
-class _HardwareCalibBoard {
-  const _HardwareCalibBoard();
-  final icm = const _HardwareCalibBoardIcm();
-  final paa = const _HardwareCalibBoardPaa();
-  final odom = const _HardwareCalibBoardOdom();
-  final state = const _HardwareCalibBoardState();
-}
-
-class _HardwareCalibBoardIcm {
-  const _HardwareCalibBoardIcm();
-  final state = const _HardwareCalibBoardIcmState();
-  final cmd = const _HardwareCalibBoardIcmCmd();
-}
-
-class _HardwareCalibBoardIcmState {
-  const _HardwareCalibBoardIcmState();
-  String get accel => 'hardware/calib_board/icm/state/accel';
-  String get gyro => 'hardware/calib_board/icm/state/gyro';
-  String get gyroCorrected => 'hardware/calib_board/icm/state/gyro_corrected';
-  String get gyroBias => 'hardware/calib_board/icm/state/gyro_bias';
-  String get temperature => 'hardware/calib_board/icm/state/temperature';
-  String get quatW => 'hardware/calib_board/icm/state/quat_w';
-  String get quatX => 'hardware/calib_board/icm/state/quat_x';
-  String get quatY => 'hardware/calib_board/icm/state/quat_y';
-  String get quatZ => 'hardware/calib_board/icm/state/quat_z';
-  String get eulerRoll => 'hardware/calib_board/icm/state/euler_roll';
-  String get eulerPitch => 'hardware/calib_board/icm/state/euler_pitch';
-  String get eulerYaw => 'hardware/calib_board/icm/state/euler_yaw';
-  String get atRest => 'hardware/calib_board/icm/state/at_rest';
-  String get biasPersisted => 'hardware/calib_board/icm/state/bias_persisted';
-}
-
-class _HardwareCalibBoardIcmCmd {
-  const _HardwareCalibBoardIcmCmd();
-  String get saveGyroBias => 'hardware/calib_board/icm/cmd/save_gyro_bias';
-  String get resetGyroBias => 'hardware/calib_board/icm/cmd/reset_gyro_bias';
-}
-
-class _HardwareCalibBoardPaa {
-  const _HardwareCalibBoardPaa();
-  final state = const _HardwareCalibBoardPaaState();
-  final cmd = const _HardwareCalibBoardPaaCmd();
-}
-
-class _HardwareCalibBoardPaaState {
-  const _HardwareCalibBoardPaaState();
-  String get deltaX => 'hardware/calib_board/paa/state/delta_x';
-  String get deltaY => 'hardware/calib_board/paa/state/delta_y';
-  String get squal => 'hardware/calib_board/paa/state/squal';
-  String get shutter => 'hardware/calib_board/paa/state/shutter';
-  String get motion => 'hardware/calib_board/paa/state/motion';
-  String get accX => 'hardware/calib_board/paa/state/acc_x';
-  String get accY => 'hardware/calib_board/paa/state/acc_y';
-  String get calCxPerCm => 'hardware/calib_board/paa/state/cal_cx_per_cm';
-  String get calCyPerCm => 'hardware/calib_board/paa/state/cal_cy_per_cm';
-  String get calHeightMm => 'hardware/calib_board/paa/state/cal_height_mm';
-  String get calOffXMm => 'hardware/calib_board/paa/state/cal_off_x_mm';
-  String get calOffYMm => 'hardware/calib_board/paa/state/cal_off_y_mm';
-  String get calValid => 'hardware/calib_board/paa/state/cal_valid';
-  String get cmDx => 'hardware/calib_board/paa/state/cm_dx';
-  String get cmDy => 'hardware/calib_board/paa/state/cm_dy';
-  String get cmPosX => 'hardware/calib_board/paa/state/cm_pos_x';
-  String get cmPosY => 'hardware/calib_board/paa/state/cm_pos_y';
-}
-
-class _HardwareCalibBoardPaaCmd {
-  const _HardwareCalibBoardPaaCmd();
-  String get setCalibration => 'hardware/calib_board/paa/cmd/set_calibration';
-  String get setOffset => 'hardware/calib_board/paa/cmd/set_offset';
-  String get resetPosition => 'hardware/calib_board/paa/cmd/reset_position';
-}
-
-class _HardwareCalibBoardOdom {
-  const _HardwareCalibBoardOdom();
-  final state = const _HardwareCalibBoardOdomState();
-  final cmd = const _HardwareCalibBoardOdomCmd();
-}
-
-class _HardwareCalibBoardOdomState {
-  const _HardwareCalibBoardOdomState();
-  String get posX => 'hardware/calib_board/odom/state/pos_x';
-  String get posY => 'hardware/calib_board/odom/state/pos_y';
-  String get heading => 'hardware/calib_board/odom/state/heading';
-}
-
-class _HardwareCalibBoardOdomCmd {
-  const _HardwareCalibBoardOdomCmd();
-  String get reset => 'hardware/calib_board/odom/cmd/reset';
-}
-
-class _HardwareCalibBoardState {
-  const _HardwareCalibBoardState();
-  String get board => 'hardware/calib_board/state/board';
-  String get port => 'hardware/calib_board/state/port';
-  String get icm => 'hardware/calib_board/state/icm';
-  String get paa => 'hardware/calib_board/state/paa';
-  String get stats => 'hardware/calib_board/state/stats';
-}
-
 class _System {
   const _System();
   final state = const _SystemState();
@@ -371,4 +272,103 @@ class _CameraState {
 class _CameraCmd {
   const _CameraCmd();
   String get request => 'camera/cmd/request';
+}
+
+class _CalibBoard {
+  const _CalibBoard();
+  final icm = const _CalibBoardIcm();
+  final paa = const _CalibBoardPaa();
+  final odom = const _CalibBoardOdom();
+  final state = const _CalibBoardState();
+}
+
+class _CalibBoardIcm {
+  const _CalibBoardIcm();
+  final state = const _CalibBoardIcmState();
+  final cmd = const _CalibBoardIcmCmd();
+}
+
+class _CalibBoardIcmState {
+  const _CalibBoardIcmState();
+  String get accel => 'calib_board/icm/state/accel';
+  String get gyro => 'calib_board/icm/state/gyro';
+  String get gyroCorrected => 'calib_board/icm/state/gyro_corrected';
+  String get gyroBias => 'calib_board/icm/state/gyro_bias';
+  String get temperature => 'calib_board/icm/state/temperature';
+  String get quatW => 'calib_board/icm/state/quat_w';
+  String get quatX => 'calib_board/icm/state/quat_x';
+  String get quatY => 'calib_board/icm/state/quat_y';
+  String get quatZ => 'calib_board/icm/state/quat_z';
+  String get eulerRoll => 'calib_board/icm/state/euler_roll';
+  String get eulerPitch => 'calib_board/icm/state/euler_pitch';
+  String get eulerYaw => 'calib_board/icm/state/euler_yaw';
+  String get atRest => 'calib_board/icm/state/at_rest';
+  String get biasPersisted => 'calib_board/icm/state/bias_persisted';
+}
+
+class _CalibBoardIcmCmd {
+  const _CalibBoardIcmCmd();
+  String get saveGyroBias => 'calib_board/icm/cmd/save_gyro_bias';
+  String get resetGyroBias => 'calib_board/icm/cmd/reset_gyro_bias';
+}
+
+class _CalibBoardPaa {
+  const _CalibBoardPaa();
+  final state = const _CalibBoardPaaState();
+  final cmd = const _CalibBoardPaaCmd();
+}
+
+class _CalibBoardPaaState {
+  const _CalibBoardPaaState();
+  String get deltaX => 'calib_board/paa/state/delta_x';
+  String get deltaY => 'calib_board/paa/state/delta_y';
+  String get squal => 'calib_board/paa/state/squal';
+  String get shutter => 'calib_board/paa/state/shutter';
+  String get motion => 'calib_board/paa/state/motion';
+  String get accX => 'calib_board/paa/state/acc_x';
+  String get accY => 'calib_board/paa/state/acc_y';
+  String get calCxPerCm => 'calib_board/paa/state/cal_cx_per_cm';
+  String get calCyPerCm => 'calib_board/paa/state/cal_cy_per_cm';
+  String get calHeightMm => 'calib_board/paa/state/cal_height_mm';
+  String get calOffXMm => 'calib_board/paa/state/cal_off_x_mm';
+  String get calOffYMm => 'calib_board/paa/state/cal_off_y_mm';
+  String get calValid => 'calib_board/paa/state/cal_valid';
+  String get cmDx => 'calib_board/paa/state/cm_dx';
+  String get cmDy => 'calib_board/paa/state/cm_dy';
+  String get cmPosX => 'calib_board/paa/state/cm_pos_x';
+  String get cmPosY => 'calib_board/paa/state/cm_pos_y';
+}
+
+class _CalibBoardPaaCmd {
+  const _CalibBoardPaaCmd();
+  String get setCalibration => 'calib_board/paa/cmd/set_calibration';
+  String get setOffset => 'calib_board/paa/cmd/set_offset';
+  String get resetPosition => 'calib_board/paa/cmd/reset_position';
+}
+
+class _CalibBoardOdom {
+  const _CalibBoardOdom();
+  final state = const _CalibBoardOdomState();
+  final cmd = const _CalibBoardOdomCmd();
+}
+
+class _CalibBoardOdomState {
+  const _CalibBoardOdomState();
+  String get posX => 'calib_board/odom/state/pos_x';
+  String get posY => 'calib_board/odom/state/pos_y';
+  String get heading => 'calib_board/odom/state/heading';
+}
+
+class _CalibBoardOdomCmd {
+  const _CalibBoardOdomCmd();
+  String get reset => 'calib_board/odom/cmd/reset';
+}
+
+class _CalibBoardState {
+  const _CalibBoardState();
+  String get board => 'calib_board/state/board';
+  String get port => 'calib_board/state/port';
+  String get icm => 'calib_board/state/icm';
+  String get paa => 'calib_board/state/paa';
+  String get stats => 'calib_board/state/stats';
 }

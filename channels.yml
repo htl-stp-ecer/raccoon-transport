@@ -109,50 +109,50 @@ channels:
   - {name: camera/state/status,     type: string_t, slots: 32, max_payload: 1MiB, doc: "Status of the camera service (JSON)."}
   - {name: camera/state/error,      type: string_t, slots: 32, max_payload: 1MiB, doc: "Error state of the camera service (JSON); a recovery overwrites it."}
 
-  # ---- hardware: calibration board (published by raccoon-calib-bridge) ---------------------------
+  # ---- calibration board (published by raccoon-calib-bridge) ---------------------------
   # The publisher is the project calibration-board/host, which is not part of this repository.
-  - {name: hardware/calib_board/icm/state/accel,          type: vector3f_t,  doc: "ICM-42688-P acceleration (g)."}
-  - {name: hardware/calib_board/icm/state/gyro,           type: vector3f_t,  doc: "ICM-42688-P angular velocity (dps)."}
-  - {name: hardware/calib_board/icm/state/gyro_corrected, type: vector3f_t,  doc: "Gyro with the bias removed (dps)."}
-  - {name: hardware/calib_board/icm/state/gyro_bias,      type: vector3f_t,  doc: "Gyro bias (dps)."}
-  - {name: hardware/calib_board/icm/state/temperature,    type: scalar_f_t,  doc: "ICM temperature (deg C)."}
-  - {name: hardware/calib_board/icm/state/quat_w,         type: scalar_f_t,  doc: "Madgwick quaternion w."}
-  - {name: hardware/calib_board/icm/state/quat_x,         type: scalar_f_t,  doc: "Madgwick quaternion x."}
-  - {name: hardware/calib_board/icm/state/quat_y,         type: scalar_f_t,  doc: "Madgwick quaternion y."}
-  - {name: hardware/calib_board/icm/state/quat_z,         type: scalar_f_t,  doc: "Madgwick quaternion z."}
-  - {name: hardware/calib_board/icm/state/euler_roll,     type: scalar_f_t,  doc: "Roll (deg)."}
-  - {name: hardware/calib_board/icm/state/euler_pitch,    type: scalar_f_t,  doc: "Pitch (deg)."}
-  - {name: hardware/calib_board/icm/state/euler_yaw,      type: scalar_f_t,  doc: "Yaw (deg)."}
-  - {name: hardware/calib_board/icm/state/at_rest,        type: scalar_i32_t, doc: "1 when the board is at rest."}
-  - {name: hardware/calib_board/icm/state/bias_persisted, type: scalar_i32_t, doc: "1 when the gyro bias is stored."}
-  - {name: hardware/calib_board/paa/state/delta_x,  type: scalar_i32_t, doc: "PAA5100 optical flow delta x (counts)."}
-  - {name: hardware/calib_board/paa/state/delta_y,  type: scalar_i32_t, doc: "PAA5100 optical flow delta y (counts)."}
-  - {name: hardware/calib_board/paa/state/squal,    type: scalar_i32_t, doc: "Surface quality."}
-  - {name: hardware/calib_board/paa/state/shutter,  type: scalar_i32_t, doc: "Shutter."}
-  - {name: hardware/calib_board/paa/state/motion,   type: scalar_i32_t, doc: "Motion flag."}
-  - {name: hardware/calib_board/paa/state/acc_x,    type: scalar_i32_t, doc: "Free-running signed counts accumulator x."}
-  - {name: hardware/calib_board/paa/state/acc_y,    type: scalar_i32_t, doc: "Free-running signed counts accumulator y."}
-  - {name: hardware/calib_board/paa/state/cal_cx_per_cm,   type: scalar_f_t,   doc: "Calibration: counts per cm, x."}
-  - {name: hardware/calib_board/paa/state/cal_cy_per_cm,   type: scalar_f_t,   doc: "Calibration: counts per cm, y."}
-  - {name: hardware/calib_board/paa/state/cal_height_mm,   type: scalar_f_t,   doc: "Calibration: sensor height (mm)."}
-  - {name: hardware/calib_board/paa/state/cal_off_x_mm,    type: scalar_f_t,   doc: "Mounting offset from the center of rotation, x (mm, body frame)."}
-  - {name: hardware/calib_board/paa/state/cal_off_y_mm,    type: scalar_f_t,   doc: "Mounting offset from the center of rotation, y (mm, body frame)."}
-  - {name: hardware/calib_board/paa/state/cal_valid,       type: scalar_i32_t, doc: "1 when the calibration is valid."}
-  - {name: hardware/calib_board/paa/state/cm_dx,           type: scalar_f_t,   doc: "Scaled delta x (cm per sample)."}
-  - {name: hardware/calib_board/paa/state/cm_dy,           type: scalar_f_t,   doc: "Scaled delta y (cm per sample)."}
-  - {name: hardware/calib_board/paa/state/cm_pos_x,        type: scalar_f_t,   doc: "Scaled position x (cm)."}
-  - {name: hardware/calib_board/paa/state/cm_pos_y,        type: scalar_f_t,   doc: "Scaled position y (cm)."}
-  - {name: hardware/calib_board/odom/state/pos_x,    type: scalar_f_t, doc: "Odometry (PAA and quaternion): x in the world frame (cm)."}
-  - {name: hardware/calib_board/odom/state/pos_y,    type: scalar_f_t, doc: "Odometry: y in the world frame (cm)."}
-  - {name: hardware/calib_board/odom/state/heading,  type: scalar_f_t, doc: "Odometry: heading (deg)."}
-  - {name: hardware/calib_board/state/board, type: string_t, slots: 32, max_payload: 1MiB, doc: "connected or disconnected."}
-  - {name: hardware/calib_board/state/port,  type: string_t, slots: 32, max_payload: 1MiB, doc: "Serial port, for example /dev/ttyACM0, or (none)."}
-  - {name: hardware/calib_board/state/icm,   type: string_t, slots: 32, max_payload: 1MiB, doc: "ok, init_failed:<reason>, no_frames_yet or board_disconnected."}
-  - {name: hardware/calib_board/state/paa,   type: string_t, slots: 32, max_payload: 1MiB, doc: "connected, absent, init_failed:<reason> or board_disconnected."}
-  - {name: hardware/calib_board/state/stats, type: string_t, slots: 32, max_payload: 1MiB, doc: "Counters, one JSON line."}
-  - {name: hardware/calib_board/paa/cmd/set_calibration, type: string_t, slots: 64, max_payload: 1MiB, doc: "Set the PAA calibration (JSON)."}
-  - {name: hardware/calib_board/paa/cmd/set_offset,      type: string_t, slots: 64, max_payload: 1MiB, doc: "Set the PAA mounting offset (JSON)."}
-  - {name: hardware/calib_board/paa/cmd/reset_position,  type: scalar_i32_t, doc: "Reset the PAA position. The value is unused."}
-  - {name: hardware/calib_board/icm/cmd/save_gyro_bias,  type: scalar_i32_t, doc: "Store the gyro bias. The value is unused."}
-  - {name: hardware/calib_board/icm/cmd/reset_gyro_bias, type: scalar_i32_t, doc: "Discard the gyro bias. The value is unused."}
-  - {name: hardware/calib_board/odom/cmd/reset,          type: scalar_i32_t, reliable: true, doc: "Reset the odometry of the board. The value is unused."}
+  - {name: calib_board/icm/state/accel,          type: vector3f_t,  doc: "ICM-42688-P acceleration (g)."}
+  - {name: calib_board/icm/state/gyro,           type: vector3f_t,  doc: "ICM-42688-P angular velocity (dps)."}
+  - {name: calib_board/icm/state/gyro_corrected, type: vector3f_t,  doc: "Gyro with the bias removed (dps)."}
+  - {name: calib_board/icm/state/gyro_bias,      type: vector3f_t,  doc: "Gyro bias (dps)."}
+  - {name: calib_board/icm/state/temperature,    type: scalar_f_t,  doc: "ICM temperature (deg C)."}
+  - {name: calib_board/icm/state/quat_w,         type: scalar_f_t,  doc: "Madgwick quaternion w."}
+  - {name: calib_board/icm/state/quat_x,         type: scalar_f_t,  doc: "Madgwick quaternion x."}
+  - {name: calib_board/icm/state/quat_y,         type: scalar_f_t,  doc: "Madgwick quaternion y."}
+  - {name: calib_board/icm/state/quat_z,         type: scalar_f_t,  doc: "Madgwick quaternion z."}
+  - {name: calib_board/icm/state/euler_roll,     type: scalar_f_t,  doc: "Roll (deg)."}
+  - {name: calib_board/icm/state/euler_pitch,    type: scalar_f_t,  doc: "Pitch (deg)."}
+  - {name: calib_board/icm/state/euler_yaw,      type: scalar_f_t,  doc: "Yaw (deg)."}
+  - {name: calib_board/icm/state/at_rest,        type: scalar_i32_t, doc: "1 when the board is at rest."}
+  - {name: calib_board/icm/state/bias_persisted, type: scalar_i32_t, doc: "1 when the gyro bias is stored."}
+  - {name: calib_board/paa/state/delta_x,  type: scalar_i32_t, doc: "PAA5100 optical flow delta x (counts)."}
+  - {name: calib_board/paa/state/delta_y,  type: scalar_i32_t, doc: "PAA5100 optical flow delta y (counts)."}
+  - {name: calib_board/paa/state/squal,    type: scalar_i32_t, doc: "Surface quality."}
+  - {name: calib_board/paa/state/shutter,  type: scalar_i32_t, doc: "Shutter."}
+  - {name: calib_board/paa/state/motion,   type: scalar_i32_t, doc: "Motion flag."}
+  - {name: calib_board/paa/state/acc_x,    type: scalar_i32_t, doc: "Free-running signed counts accumulator x."}
+  - {name: calib_board/paa/state/acc_y,    type: scalar_i32_t, doc: "Free-running signed counts accumulator y."}
+  - {name: calib_board/paa/state/cal_cx_per_cm,   type: scalar_f_t,   doc: "Calibration: counts per cm, x."}
+  - {name: calib_board/paa/state/cal_cy_per_cm,   type: scalar_f_t,   doc: "Calibration: counts per cm, y."}
+  - {name: calib_board/paa/state/cal_height_mm,   type: scalar_f_t,   doc: "Calibration: sensor height (mm)."}
+  - {name: calib_board/paa/state/cal_off_x_mm,    type: scalar_f_t,   doc: "Mounting offset from the center of rotation, x (mm, body frame)."}
+  - {name: calib_board/paa/state/cal_off_y_mm,    type: scalar_f_t,   doc: "Mounting offset from the center of rotation, y (mm, body frame)."}
+  - {name: calib_board/paa/state/cal_valid,       type: scalar_i32_t, doc: "1 when the calibration is valid."}
+  - {name: calib_board/paa/state/cm_dx,           type: scalar_f_t,   doc: "Scaled delta x (cm per sample)."}
+  - {name: calib_board/paa/state/cm_dy,           type: scalar_f_t,   doc: "Scaled delta y (cm per sample)."}
+  - {name: calib_board/paa/state/cm_pos_x,        type: scalar_f_t,   doc: "Scaled position x (cm)."}
+  - {name: calib_board/paa/state/cm_pos_y,        type: scalar_f_t,   doc: "Scaled position y (cm)."}
+  - {name: calib_board/odom/state/pos_x,    type: scalar_f_t, doc: "Odometry (PAA and quaternion): x in the world frame (cm)."}
+  - {name: calib_board/odom/state/pos_y,    type: scalar_f_t, doc: "Odometry: y in the world frame (cm)."}
+  - {name: calib_board/odom/state/heading,  type: scalar_f_t, doc: "Odometry: heading (deg)."}
+  - {name: calib_board/state/board, type: string_t, slots: 32, max_payload: 1MiB, doc: "connected or disconnected."}
+  - {name: calib_board/state/port,  type: string_t, slots: 32, max_payload: 1MiB, doc: "Serial port, for example /dev/ttyACM0, or (none)."}
+  - {name: calib_board/state/icm,   type: string_t, slots: 32, max_payload: 1MiB, doc: "ok, init_failed:<reason>, no_frames_yet or board_disconnected."}
+  - {name: calib_board/state/paa,   type: string_t, slots: 32, max_payload: 1MiB, doc: "connected, absent, init_failed:<reason> or board_disconnected."}
+  - {name: calib_board/state/stats, type: string_t, slots: 32, max_payload: 1MiB, doc: "Counters, one JSON line."}
+  - {name: calib_board/paa/cmd/set_calibration, type: string_t, slots: 64, max_payload: 1MiB, doc: "Set the PAA calibration (JSON)."}
+  - {name: calib_board/paa/cmd/set_offset,      type: string_t, slots: 64, max_payload: 1MiB, doc: "Set the PAA mounting offset (JSON)."}
+  - {name: calib_board/paa/cmd/reset_position,  type: scalar_i32_t, doc: "Reset the PAA position. The value is unused."}
+  - {name: calib_board/icm/cmd/save_gyro_bias,  type: scalar_i32_t, doc: "Store the gyro bias. The value is unused."}
+  - {name: calib_board/icm/cmd/reset_gyro_bias, type: scalar_i32_t, doc: "Discard the gyro bias. The value is unused."}
+  - {name: calib_board/odom/cmd/reset,          type: scalar_i32_t, reliable: true, doc: "Reset the odometry of the board. The value is unused."}

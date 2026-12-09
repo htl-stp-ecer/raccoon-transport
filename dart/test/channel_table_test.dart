@@ -7,8 +7,8 @@ void main() {
     expect(channels.hardware.latch.cmd.engaged, 'hardware/latch/cmd/engaged');
     expect(channels.messages.error, 'messages/error');
     expect(channels.camera.state.frame, 'camera/state/frame');
-    expect(channels.hardware.calibBoard.icm.state.gyroCorrected,
-        'hardware/calib_board/icm/state/gyro_corrected');
+    expect(channels.calibBoard.icm.state.gyroCorrected,
+        'calib_board/icm/state/gyro_corrected');
   });
 
   test('a channel of a port range is a function of the port', () {

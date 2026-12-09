@@ -187,73 +187,6 @@ class channels:
                 BEMF_ACTIVE = "hardware/feature/state/bemf_active"
 
 
-        class calib_board:
-            class icm:
-                class state:
-                    ACCEL = "hardware/calib_board/icm/state/accel"
-                    GYRO = "hardware/calib_board/icm/state/gyro"
-                    GYRO_CORRECTED = "hardware/calib_board/icm/state/gyro_corrected"
-                    GYRO_BIAS = "hardware/calib_board/icm/state/gyro_bias"
-                    TEMPERATURE = "hardware/calib_board/icm/state/temperature"
-                    QUAT_W = "hardware/calib_board/icm/state/quat_w"
-                    QUAT_X = "hardware/calib_board/icm/state/quat_x"
-                    QUAT_Y = "hardware/calib_board/icm/state/quat_y"
-                    QUAT_Z = "hardware/calib_board/icm/state/quat_z"
-                    EULER_ROLL = "hardware/calib_board/icm/state/euler_roll"
-                    EULER_PITCH = "hardware/calib_board/icm/state/euler_pitch"
-                    EULER_YAW = "hardware/calib_board/icm/state/euler_yaw"
-                    AT_REST = "hardware/calib_board/icm/state/at_rest"
-                    BIAS_PERSISTED = "hardware/calib_board/icm/state/bias_persisted"
-
-                class cmd:
-                    SAVE_GYRO_BIAS = "hardware/calib_board/icm/cmd/save_gyro_bias"
-                    RESET_GYRO_BIAS = "hardware/calib_board/icm/cmd/reset_gyro_bias"
-
-
-            class paa:
-                class state:
-                    DELTA_X = "hardware/calib_board/paa/state/delta_x"
-                    DELTA_Y = "hardware/calib_board/paa/state/delta_y"
-                    SQUAL = "hardware/calib_board/paa/state/squal"
-                    SHUTTER = "hardware/calib_board/paa/state/shutter"
-                    MOTION = "hardware/calib_board/paa/state/motion"
-                    ACC_X = "hardware/calib_board/paa/state/acc_x"
-                    ACC_Y = "hardware/calib_board/paa/state/acc_y"
-                    CAL_CX_PER_CM = "hardware/calib_board/paa/state/cal_cx_per_cm"
-                    CAL_CY_PER_CM = "hardware/calib_board/paa/state/cal_cy_per_cm"
-                    CAL_HEIGHT_MM = "hardware/calib_board/paa/state/cal_height_mm"
-                    CAL_OFF_X_MM = "hardware/calib_board/paa/state/cal_off_x_mm"
-                    CAL_OFF_Y_MM = "hardware/calib_board/paa/state/cal_off_y_mm"
-                    CAL_VALID = "hardware/calib_board/paa/state/cal_valid"
-                    CM_DX = "hardware/calib_board/paa/state/cm_dx"
-                    CM_DY = "hardware/calib_board/paa/state/cm_dy"
-                    CM_POS_X = "hardware/calib_board/paa/state/cm_pos_x"
-                    CM_POS_Y = "hardware/calib_board/paa/state/cm_pos_y"
-
-                class cmd:
-                    SET_CALIBRATION = "hardware/calib_board/paa/cmd/set_calibration"
-                    SET_OFFSET = "hardware/calib_board/paa/cmd/set_offset"
-                    RESET_POSITION = "hardware/calib_board/paa/cmd/reset_position"
-
-
-            class odom:
-                class state:
-                    POS_X = "hardware/calib_board/odom/state/pos_x"
-                    POS_Y = "hardware/calib_board/odom/state/pos_y"
-                    HEADING = "hardware/calib_board/odom/state/heading"
-
-                class cmd:
-                    RESET = "hardware/calib_board/odom/cmd/reset"
-
-
-            class state:
-                BOARD = "hardware/calib_board/state/board"
-                PORT = "hardware/calib_board/state/port"
-                ICM = "hardware/calib_board/state/icm"
-                PAA = "hardware/calib_board/state/paa"
-                STATS = "hardware/calib_board/state/stats"
-
-
 
     class system:
         class state:
@@ -284,3 +217,69 @@ class channels:
             REQUEST = "camera/cmd/request"
 
         RESPONSE = "camera/response"
+
+    class calib_board:
+        class icm:
+            class state:
+                ACCEL = "calib_board/icm/state/accel"
+                GYRO = "calib_board/icm/state/gyro"
+                GYRO_CORRECTED = "calib_board/icm/state/gyro_corrected"
+                GYRO_BIAS = "calib_board/icm/state/gyro_bias"
+                TEMPERATURE = "calib_board/icm/state/temperature"
+                QUAT_W = "calib_board/icm/state/quat_w"
+                QUAT_X = "calib_board/icm/state/quat_x"
+                QUAT_Y = "calib_board/icm/state/quat_y"
+                QUAT_Z = "calib_board/icm/state/quat_z"
+                EULER_ROLL = "calib_board/icm/state/euler_roll"
+                EULER_PITCH = "calib_board/icm/state/euler_pitch"
+                EULER_YAW = "calib_board/icm/state/euler_yaw"
+                AT_REST = "calib_board/icm/state/at_rest"
+                BIAS_PERSISTED = "calib_board/icm/state/bias_persisted"
+
+            class cmd:
+                SAVE_GYRO_BIAS = "calib_board/icm/cmd/save_gyro_bias"
+                RESET_GYRO_BIAS = "calib_board/icm/cmd/reset_gyro_bias"
+
+
+        class paa:
+            class state:
+                DELTA_X = "calib_board/paa/state/delta_x"
+                DELTA_Y = "calib_board/paa/state/delta_y"
+                SQUAL = "calib_board/paa/state/squal"
+                SHUTTER = "calib_board/paa/state/shutter"
+                MOTION = "calib_board/paa/state/motion"
+                ACC_X = "calib_board/paa/state/acc_x"
+                ACC_Y = "calib_board/paa/state/acc_y"
+                CAL_CX_PER_CM = "calib_board/paa/state/cal_cx_per_cm"
+                CAL_CY_PER_CM = "calib_board/paa/state/cal_cy_per_cm"
+                CAL_HEIGHT_MM = "calib_board/paa/state/cal_height_mm"
+                CAL_OFF_X_MM = "calib_board/paa/state/cal_off_x_mm"
+                CAL_OFF_Y_MM = "calib_board/paa/state/cal_off_y_mm"
+                CAL_VALID = "calib_board/paa/state/cal_valid"
+                CM_DX = "calib_board/paa/state/cm_dx"
+                CM_DY = "calib_board/paa/state/cm_dy"
+                CM_POS_X = "calib_board/paa/state/cm_pos_x"
+                CM_POS_Y = "calib_board/paa/state/cm_pos_y"
+
+            class cmd:
+                SET_CALIBRATION = "calib_board/paa/cmd/set_calibration"
+                SET_OFFSET = "calib_board/paa/cmd/set_offset"
+                RESET_POSITION = "calib_board/paa/cmd/reset_position"
+
+
+        class odom:
+            class state:
+                POS_X = "calib_board/odom/state/pos_x"
+                POS_Y = "calib_board/odom/state/pos_y"
+                HEADING = "calib_board/odom/state/heading"
+
+            class cmd:
+                RESET = "calib_board/odom/cmd/reset"
+
+
+        class state:
+            BOARD = "calib_board/state/board"
+            PORT = "calib_board/state/port"
+            ICM = "calib_board/state/icm"
+            PAA = "calib_board/state/paa"
+            STATS = "calib_board/state/stats"

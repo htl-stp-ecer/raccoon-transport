@@ -1,11 +1,371 @@
 {
-  "hash": "1d984cf2672663a9",
+  "hash": "ee7424c50cd49e05",
   "format": 1,
   "ring": {
     "magic": 1380143682,
     "version": 4
   },
   "channels": [
+    {
+      "name": "calib_board/icm/cmd/reset_gyro_bias",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": false
+    },
+    {
+      "name": "calib_board/icm/cmd/save_gyro_bias",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": false
+    },
+    {
+      "name": "calib_board/icm/state/accel",
+      "type": "vector3f_t",
+      "slots": 64,
+      "payload": 20,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/at_rest",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/bias_persisted",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/euler_pitch",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/euler_roll",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/euler_yaw",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/gyro",
+      "type": "vector3f_t",
+      "slots": 64,
+      "payload": 20,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/gyro_bias",
+      "type": "vector3f_t",
+      "slots": 64,
+      "payload": 20,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/gyro_corrected",
+      "type": "vector3f_t",
+      "slots": 64,
+      "payload": 20,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/quat_w",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/quat_x",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/quat_y",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/quat_z",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/icm/state/temperature",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/odom/cmd/reset",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": true,
+      "retained": false
+    },
+    {
+      "name": "calib_board/odom/state/heading",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/odom/state/pos_x",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/odom/state/pos_y",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/cmd/reset_position",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": false
+    },
+    {
+      "name": "calib_board/paa/cmd/set_calibration",
+      "type": "string_t",
+      "slots": 64,
+      "payload": 1048576,
+      "reliable": false,
+      "retained": false
+    },
+    {
+      "name": "calib_board/paa/cmd/set_offset",
+      "type": "string_t",
+      "slots": 64,
+      "payload": 1048576,
+      "reliable": false,
+      "retained": false
+    },
+    {
+      "name": "calib_board/paa/state/acc_x",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/acc_y",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/cal_cx_per_cm",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/cal_cy_per_cm",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/cal_height_mm",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/cal_off_x_mm",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/cal_off_y_mm",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/cal_valid",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/cm_dx",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/cm_dy",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/cm_pos_x",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/cm_pos_y",
+      "type": "scalar_f_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/delta_x",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/delta_y",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/motion",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/shutter",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/paa/state/squal",
+      "type": "scalar_i32_t",
+      "slots": 64,
+      "payload": 12,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/state/board",
+      "type": "string_t",
+      "slots": 32,
+      "payload": 1048576,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/state/icm",
+      "type": "string_t",
+      "slots": 32,
+      "payload": 1048576,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/state/paa",
+      "type": "string_t",
+      "slots": 32,
+      "payload": 1048576,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/state/port",
+      "type": "string_t",
+      "slots": 32,
+      "payload": 1048576,
+      "reliable": false,
+      "retained": true
+    },
+    {
+      "name": "calib_board/state/stats",
+      "type": "string_t",
+      "slots": 32,
+      "payload": 1048576,
+      "reliable": false,
+      "retained": true
+    },
     {
       "name": "camera/cmd/request",
       "type": "string_t",
@@ -107,366 +467,6 @@
       "type": "scalar_f_t",
       "slots": 64,
       "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/cmd/reset_gyro_bias",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": false
-    },
-    {
-      "name": "hardware/calib_board/icm/cmd/save_gyro_bias",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": false
-    },
-    {
-      "name": "hardware/calib_board/icm/state/accel",
-      "type": "vector3f_t",
-      "slots": 64,
-      "payload": 20,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/at_rest",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/bias_persisted",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/euler_pitch",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/euler_roll",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/euler_yaw",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/gyro",
-      "type": "vector3f_t",
-      "slots": 64,
-      "payload": 20,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/gyro_bias",
-      "type": "vector3f_t",
-      "slots": 64,
-      "payload": 20,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/gyro_corrected",
-      "type": "vector3f_t",
-      "slots": 64,
-      "payload": 20,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/quat_w",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/quat_x",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/quat_y",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/quat_z",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/icm/state/temperature",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/odom/cmd/reset",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": true,
-      "retained": false
-    },
-    {
-      "name": "hardware/calib_board/odom/state/heading",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/odom/state/pos_x",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/odom/state/pos_y",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/cmd/reset_position",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": false
-    },
-    {
-      "name": "hardware/calib_board/paa/cmd/set_calibration",
-      "type": "string_t",
-      "slots": 64,
-      "payload": 1048576,
-      "reliable": false,
-      "retained": false
-    },
-    {
-      "name": "hardware/calib_board/paa/cmd/set_offset",
-      "type": "string_t",
-      "slots": 64,
-      "payload": 1048576,
-      "reliable": false,
-      "retained": false
-    },
-    {
-      "name": "hardware/calib_board/paa/state/acc_x",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/acc_y",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/cal_cx_per_cm",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/cal_cy_per_cm",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/cal_height_mm",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/cal_off_x_mm",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/cal_off_y_mm",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/cal_valid",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/cm_dx",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/cm_dy",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/cm_pos_x",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/cm_pos_y",
-      "type": "scalar_f_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/delta_x",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/delta_y",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/motion",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/shutter",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/paa/state/squal",
-      "type": "scalar_i32_t",
-      "slots": 64,
-      "payload": 12,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/state/board",
-      "type": "string_t",
-      "slots": 32,
-      "payload": 1048576,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/state/icm",
-      "type": "string_t",
-      "slots": 32,
-      "payload": 1048576,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/state/paa",
-      "type": "string_t",
-      "slots": 32,
-      "payload": 1048576,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/state/port",
-      "type": "string_t",
-      "slots": 32,
-      "payload": 1048576,
-      "reliable": false,
-      "retained": true
-    },
-    {
-      "name": "hardware/calib_board/state/stats",
-      "type": "string_t",
-      "slots": 32,
-      "payload": 1048576,
       "reliable": false,
       "retained": true
     },
