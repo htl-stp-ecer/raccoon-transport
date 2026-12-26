@@ -58,7 +58,7 @@ channels:
   - {name: "hardware/motor/{port}/cmd/reset_position", ports: "0..3", type: scalar_i32_t, reliable: true, doc: "Reset the position counter to 0. The value is unused."}
 
   # ---- hardware: servos ---------------------------------------------------------
-  - {name: "hardware/servo/{port}/state/mode",     ports: "0..3", type: scalar_i8_t,  doc: "Servo mode: 0 fully disabled, 1 disabled, 2 PWM, 3 bus servo."}
+  - {name: "hardware/servo/{port}/state/mode",     ports: "0..3", type: scalar_i8_t,  doc: "Servo mode: 0 fully disabled (no port is active, 6 V servo supply off), 1 disabled (no PWM, supply on for another port), 2 PWM, 3 bus servo."}
   - {name: "hardware/servo/{port}/state/position", ports: "0..3", type: scalar_f_t,   doc: "Servo position (degrees)."}
   - {name: "hardware/servo/{port}/state/feedback", ports: "0..3", type: vector3f_t,   doc: "Bus servo: x = position (deg, multi-turn), y = speed (deg/s), z = load (% of max torque, signed)."}
   - {name: "hardware/servo/{port}/state/health",   ports: "0..3", type: vector3f_t,   doc: "Bus servo: x = voltage (V), y = temperature (deg C), z = error bits (-1: no servo answers)."}
